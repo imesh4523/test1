@@ -1,0 +1,238 @@
+{
+  "products": [
+    {
+      "name": "AWS EC2 8vCPU Instance",
+      "description": "High-performance AWS EC2 instance with 8 virtual CPUs, perfect for medium to large workloads. Includes 16GB RAM and 160GB SSD storage.",
+      "provider": "AWS",
+      "price": "4.00",
+      "stock": 100,
+      "status": "active",
+      "credits": "$100 AWS Credits",
+      "accountType": "business",
+      "features": [
+        "8 vCPU cores",
+        "16GB RAM", 
+        "160GB SSD storage",
+        "High network performance",
+        "24/7 support",
+        "$100 AWS credits included"
+      ]
+    },
+    {
+      "name": "AWS EC2 32vCPU Instance",
+      "description": "Powerful AWS EC2 instance with 32 virtual CPUs for enterprise-grade applications. Includes 64GB RAM and 640GB SSD storage.",
+      "provider": "AWS",
+      "price": "9.00",
+      "stock": 50,
+      "status": "active",
+      "credits": "$300 AWS Credits",
+      "accountType": "enterprise",
+      "features": [
+        "32 vCPU cores",
+        "64GB RAM",
+        "640GB SSD storage",
+        "Maximum network performance",
+        "Priority 24/7 support",
+        "$300 AWS credits included"
+      ]
+    },
+    {
+      "name": "AWS EC2 64vCPU Instance",
+      "description": "Ultimate AWS EC2 instance with 64 virtual CPUs for the most demanding applications. Includes 128GB RAM and 1.2TB SSD storage.",
+      "provider": "AWS",
+      "price": "14.00",
+      "stock": 25,
+      "status": "active",
+      "credits": "$500 AWS Credits",
+      "accountType": "enterprise",
+      "features": [
+        "64 vCPU cores",
+        "128GB RAM",
+        "1.2TB SSD storage",
+        "Maximum network performance",
+        "Dedicated support manager",
+        "$500 AWS credits included"
+      ]
+    },
+    {
+      "name": "Kamatera Cloud Server - 5 Instance Limit",
+      "description": "Kamatera cloud hosting with support for up to 5 concurrent instances. Ideal for small to medium businesses with flexible scaling needs.",
+      "provider": "Kamatera",
+      "price": "7.00",
+      "stock": 75,
+      "status": "active", 
+      "credits": "$50 Kamatera Credits",
+      "accountType": "business",
+      "features": [
+        "Up to 5 cloud instances",
+        "Flexible resource allocation",
+        "Global data centers",
+        "99.95% uptime SLA",
+        "24/7 technical support",
+        "$50 credits included"
+      ]
+    },
+    {
+      "name": "Kamatera Cloud Server - 10 Instance Limit",
+      "description": "Enhanced Kamatera cloud hosting with support for up to 10 concurrent instances. Perfect for growing businesses and development teams.",
+      "provider": "Kamatera",
+      "price": "10.00",
+      "stock": 60,
+      "status": "active",
+      "credits": "$100 Kamatera Credits",
+      "accountType": "business",
+      "features": [
+        "Up to 10 cloud instances",
+        "Advanced resource management",
+        "Global data centers",
+        "99.95% uptime SLA",
+        "Priority support",
+        "$100 credits included"
+      ]
+    },
+    {
+      "name": "DigitalOcean Droplets - 10 Droplet Package",
+      "description": "DigitalOcean package with 10 high-performance droplets. Each droplet includes 2GB RAM, 1 vCPU, and 50GB SSD storage.",
+      "provider": "DigitalOcean",
+      "price": "14.00",
+      "stock": 80,
+      "status": "active",
+      "credits": "$100 DO Credits",
+      "accountType": "business",
+      "features": [
+        "10 droplets included",
+        "2GB RAM per droplet",
+        "1 vCPU per droplet",
+        "50GB SSD per droplet",
+        "Global data centers",
+        "$100 DigitalOcean credits"
+      ]
+    },
+    {
+      "name": "DigitalOcean Droplets - 3 Premium Droplet Package",
+      "description": "Premium DigitalOcean package with 3 high-performance droplets. Each droplet includes 8GB RAM, 4 vCPU, and 160GB SSD storage.",
+      "provider": "DigitalOcean",
+      "price": "14.00",
+      "stock": 40,
+      "status": "active",
+      "credits": "$200 DO Credits",
+      "accountType": "enterprise",
+      "features": [
+        "3 premium droplets included",
+        "8GB RAM per droplet",
+        "4 vCPU per droplet",
+        "160GB SSD per droplet",
+        "Premium network performance",
+        "$200 DigitalOcean credits"
+      ]
+    },
+    {
+      "name": "Azure Free Trial Account",
+      "description": "Microsoft Azure free trial account with $200 credits and access to popular Azure services for 30 days. Perfect for testing and development.",
+      "provider": "Azure",
+      "price": "10.00",
+      "stock": 200,
+      "status": "active",
+      "credits": "$200 Azure Credits",
+      "accountType": "personal",
+      "features": [
+        "$200 free credits",
+        "30 days trial period",
+        "Access to 25+ free services",
+        "Popular services included",
+        "No upfront commitment",
+        "Easy upgrade to pay-as-you-go"
+      ]
+    },
+    {
+      "name": "Azure Pay-As-You-Go Account",
+      "description": "Microsoft Azure pay-as-you-go account with flexible billing and access to all Azure services. Only pay for what you use.",
+      "provider": "Azure",
+      "price": "5.00",
+      "stock": 150,
+      "status": "active",
+      "credits": "$150 Azure Credits",
+      "accountType": "business",
+      "features": [
+        "Pay-as-you-go billing",
+        "Access to all Azure services",
+        "No monthly commitment",
+        "Enterprise-grade security",
+        "24/7 technical support",
+        "$150 starter credits"
+      ]
+    },
+    {
+      "name": "Linode Cloud Server - Standard Plan",
+      "description": "Linode cloud server with high-performance SSD storage and excellent network connectivity. Includes 4GB RAM, 2 vCPU, and 80GB storage.",
+      "provider": "Linode",
+      "price": "9.00",
+      "stock": 90,
+      "status": "active",
+      "credits": "$100 Linode Credits",
+      "accountType": "business",
+      "features": [
+        "4GB RAM",
+        "2 vCPU cores",
+        "80GB SSD storage",
+        "40Gbps network connectivity",
+        "11 global data centers",
+        "$100 Linode credits"
+      ]
+    },
+    {
+      "name": "Google Cloud Platform - Starter Package",
+      "description": "GCP starter package with compute engine instances and essential services. Includes $300 free credits and access to popular GCP services.",
+      "provider": "GCP",
+      "price": "25.00",
+      "stock": 100,
+      "status": "active",
+      "credits": "$300 GCP Credits",
+      "accountType": "business",
+      "features": [
+        "$300 free credits",
+        "Compute Engine access",
+        "Cloud Storage included",
+        "BigQuery access",
+        "Global infrastructure",
+        "24/7 support"
+      ]
+    },
+    {
+      "name": "cPanel Shared Hosting - Standard Plan",
+      "description": "Professional cPanel shared hosting with MySQL database support. Perfect for websites and small applications with full cPanel control panel access.",
+      "provider": "cPanel",
+      "price": "15.00",
+      "stock": 100,
+      "status": "active",
+      "credits": "First month free",
+      "accountType": "personal",
+      "features": [
+        "cPanel control panel",
+        "MySQL database support",
+        "PHP/Apache hosting",
+        "Email accounts included",
+        "SSL certificate",
+        "24/7 support"
+      ]
+    },
+    {
+      "name": "cPanel Shared Hosting - Business Plan",
+      "description": "Enhanced cPanel shared hosting with MySQL databases for business websites. Includes advanced features and priority support.",
+      "provider": "cPanel",
+      "price": "25.00",
+      "stock": 75,
+      "status": "active",
+      "credits": "Setup fee waived",
+      "accountType": "business",
+      "features": [
+        "Advanced cPanel features",
+        "Multiple MySQL databases",
+        "Enhanced PHP support",
+        "Business email hosting",
+        "Premium SSL certificate",
+        "Priority support"
+      ]
+    }
+  ]
+}
